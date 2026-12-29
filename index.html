@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Yakkai Assessments</title>
+<meta name="claude:search" content="Yakkai Assessments explores body types in Siddha medicine. A beige and brown page with a holographic 3D body, a 24-hour kutram Earth, a seven-panel self-assessment with a result, a short blog and contact details.">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#efe3cd;--ink:#3b2616;--card:#f9f2e4;--line:#c9ae87;--br:#7a4a26;--on:#fff8ec;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#2a1c12;--ink:#f0e2c8;--card:#38271a;--line:#6b5138;--br:#d6a873;--on:#2a1c12;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#2a1c12;--ink:#f0e2c8;--card:#38271a;--line:#6b5138;--br:#d6a873;--on:#2a1c12;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}*{box-sizing:inherit}
+html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,sans-serif}
+section{min-height:100vh;max-width:900px;margin:auto;padding:40px 18px;display:flex;flex-direction:column;justify-content:center;gap:14px;border-bottom:1px solid var(--line)}
+h1,h2,h3{font-family:Marcellus,serif;font-weight:400;line-height:1.25;margin:0}h1{font-size:2.3rem}h2{font-size:1.8rem}p{margin:0}
+.stage{height:58vh;min-height:360px;border-radius:14px;overflow:hidden;background:#1c120b;border:3px double #a9804f;color:#fff}canvas{display:block}
+.card,details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+summary{cursor:pointer;font:1.15rem Marcellus,serif}fieldset{border:0;border-top:1px solid var(--line);padding:10px 0;margin:10px 0 0}label{display:block;padding:5px 0}
+.btn,button,select{font:600 1rem Mukta,sans-serif;padding:11px 20px;border-radius:6px;border:1px solid var(--br);background:var(--br);color:var(--on);cursor:pointer;text-decoration:none;align-self:flex-start}
+select{background:var(--card);color:var(--ink)}a{color:var(--br)}a.btn{color:var(--on)}textarea{width:100%;font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px}
+.bar{height:14px;background:#1c120b;border-radius:8px;overflow:hidden}.bar i{display:block;height:100%}
+.key b{display:inline-block;margin-right:12px;padding:0 10px;border-radius:20px;background:#1c120b;font-weight:600}
+
+body{font-size:17px}
+nav{position:sticky;top:env(safe-area-inset-top,0);z-index:9;display:flex;gap:18px;align-items:center;padding:14px 5vw;background:var(--bg);border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap}
+nav strong{font:1.35rem Marcellus,serif;letter-spacing:.18em;margin-right:auto}nav a{color:var(--ink);text-decoration:none;font-size:.95rem}
+section{min-height:0;max-width:1080px;padding:80px 22px;gap:20px}h2{font-size:clamp(2rem,6vw,2.8rem)}
+.hero{max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));align-items:center;gap:8px;padding:48px 6vw;background:radial-gradient(circle at 70% 45%,#4a2f1b,#170e08 70%);color:#f6ead3;border:0}
+.hero h1{font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.08;margin-bottom:18px}.hero p{max-width:34rem;opacity:.85;margin-bottom:26px}.hero .btn{background:#e2bd85;border-color:#e2bd85;color:#22140a;display:inline-block}
+.hero .stage{height:72vh;background:none;border:0}.stage{border:0;border-radius:4px;box-shadow:0 24px 50px -24px #000a}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}.three div{border-top:3px solid var(--c);padding-top:12px}
+.card,details{border-radius:4px;padding:20px}.btn,button,select{border-radius:2px}
+footer{padding:28px 6vw;background:#170e08;color:#d9c4a0;text-align:center;font-size:.9rem}
+</style></head><body>
+<nav><strong>YAKKAI</strong><a href="#body">The body</a><a href="#time">Kutram clock</a><a href="#test">Assessment</a><a href="#blog">Journal</a><a href="#contact">Contact</a></nav>
+<section class="hero"><div><h1>Understand your body. Understand yourself.</h1><p>Good morning! Yakkai Assessments is here, where you can learn about your body type in Siddha medicine. The three humors influence what you think, how you eat, feel, react and communicate, how you get disease and how your body reacts.</p><a class="btn" href="#test">Test your assessment</a></div><div class="stage" id="s1" role="img" aria-label="Rotating human figure made of light"></div></section>
+<section id="body"><h2>Three humors, one body</h2><div class="stage" id="s2" role="img" aria-label="Projected body showing Vatham, Pitham and Kapham regions"></div><div class="three"><div style="--c:#3d8bff"><h3>Vatham</h3><p>Head to neck. Air and space: movement, breath, speech.</p></div><div style="--c:#e0453a"><h3>Pitham</h3><p>Neck to hip. Fire: digestion, heat, judgement.</p></div><div style="--c:#fff"><h3>Kapham</h3><p>Hip to foot. Water and earth: strength, calm, stability.</p></div></div></section>
+<section id="time"><h2>The world and the kutram clock</h2><p id="clock" aria-live="polite"></p><select id="tz" aria-label="Time zone"><option value="Asia/Kolkata">India (IST)</option><option value="Asia/Dubai">GST (UTC+4)</option><option value="UTC">GMT</option></select><div class="stage" id="s3"></div><p class="key"><b style="color:#6aa8ff">6–10 Vatham</b><b style="color:#ff6a58">10–2 Pitham</b><b style="color:#fff">2–6 Kapham</b></p></section>
+<section id="test"><h2>Yakkai assessments</h2><p>A: it changes noticeably. B: it changes slightly. C: it remains fairly consistent.</p><button id="start">Test your assessment</button><div id="panels" hidden></div><div class="card" id="res" hidden aria-live="polite"></div></section>
+<section id="blog"><h2>Why Yakkai is important</h2><p><b>To understand yourself better.</b></p><p>Yakkai means the body. Siddha medicine sees each person as carrying Vatham, Pitham and Kapham in their own proportion. Noticing yours helps you observe your appetite, sleep, temper and speech, and what tends to trouble you.</p><p>It is a way of learning about yourself and does not replace a physician.</p></section>
+<section id="contact"><h2>Questions and answers</h2><div class="card"><h3>Why is Yakkai important?</h3><p>To understand yourself better.</p></div><h2>Comments</h2><textarea id="msg" rows="3" aria-label="Your comment or question"></textarea><a class="btn" id="send" href="mailto:Vjsiddha072@gmail.com">Send by email</a><h2>Contact us</h2><p>Vijayalakshmi<br><a href="mailto:Vjsiddha072@gmail.com">Vjsiddha072@gmail.com</a><br><a href="tel:8270107812">8270107812</a></p></section>
+<footer>Yakkai Assessments. An educational guide based on Siddha medicine, not a medical diagnosis.</footer>
+<script>
+const $=i=>document.getElementById(i),P=[["How you think", [["When learning new information, your pattern is:", ["Quick to learn but forgets easily", "Understands clearly and retains well", "Learns slowly but remembers long term"]], ["Your ability to focus is:", ["Easily distracted", "Intense but short bursts", "Sustained and steady"]], ["Decision making style:", ["Indecisive or variable", "Quick and assertive", "Slow but consistent"]], ["Task handling pattern:", ["Starts many but incomplete", "Completes efficiently", "Slow but completes"]], ["Learning behaviour:", ["Curious but inconsistent", "Analytical", "Patient and steady"]]]], ["How you eat", [["How consistent is your hunger timing?", ["Highly irregular", "Regular with strong intensity", "Regular but mild"]], ["If a meal is delayed, what happens?", ["No consistent reaction", "Irritability or discomfort", "Can tolerate without issue"]], ["After eating a normal meal, how do you feel?", ["Still low in energy", "Energized but warm or heated", "Heavy and satisfied"]], ["How would you describe your digestion over time?", ["Variable and unpredictable", "Strong and efficient", "Slow but steady"]], ["Overeating is mostly triggered by:", ["Irregular hunger", "Strong taste craving", "Comfort eating"]]]], ["How you feel", [["Under stress, your primary reaction is:", ["Anxiety or worry", "Irritation or anger", "Withdrawal or calmness"]], ["Emotional changes are:", ["Rapid and frequent", "Intense but controlled", "Slow and stable"]], ["Response to stress over time:", ["Becomes unstable", "Becomes reactive", "Remains stable"]], ["After social interaction:", ["Feels drained", "Feels stimulated", "Neutral"]]]], ["How you react", [["How do you respond to conflict?", ["Avoid or feel uneasy", "Confront directly", "Remain calm or detached"]], ["When routine changes suddenly:", ["Disoriented", "Adjusts quickly", "Slowly adapts"]], ["Response to routine:", ["Prefers change", "Balanced", "Prefers fixed routine"]], ["Reaction time:", ["Quick but inconsistent", "Fast and accurate", "Slower but steady"]], ["Sensitivity to environment:", ["Highly sensitive", "Moderately reactive", "Stable"]]]], ["How you communicate", [["Your speech pattern is:", ["Fast or irregular", "Clear and direct", "Minimal and steady"]], ["Communication style:", ["Expressive but inconsistent", "Assertive and precise", "Reserved"]], ["Your social relationships tend to be:", ["Frequently changing", "Selective", "Long term and stable"]], ["Speaking quality:", ["Speaks greatly, attractive and talkative", "Speaks good and stable", "Calm and satisfied"]]]], ["Body response", [["6.1 How easily does your weight change?", ["My weight fluctuates easily", "My weight changes gradually", "My weight tends to remain stable or increase easily"]], ["6.2 How would you describe your bowel habits?", ["Variable or irregular", "Usually regular, sometimes loose", "Slow or infrequent"]], ["6.3 How does your skin respond to weather changes?", ["It becomes dry or rough easily", "It becomes warm, sensitive or irritated", "It tends to be thicker, oilier or more stable"]], ["6.4 How quickly do you usually recover after physical exertion?", ["I tire quickly but recover relatively fast", "I recover at a moderate pace", "I have good endurance but may recover slowly"]], ["6.5 Have you experienced recurring health problems? (optional)", ["Yes, symptoms tend to vary frequently", "Yes, certain symptoms recur in similar patterns", "Yes, problems tend to be persistent or prolonged"], 1]]], ["Health signals", [["Do you experience sleep disturbances? (e.g., grinding, restlessness)", ["Frequent", "Occasionally", "Rarely"]], ["Fatigue pattern:", ["Occurs easily", "After exertion", "Rarely"]], ["Burping or belching after meals:", ["Frequent and irregular", "Associated with heat or acidity", "Rare"]], ["Muscle tightness or twitching:", ["Frequent and irregular", "Occasionally with stress", "Rare"]], ["Your body reacts to oily foods:", ["Discomfort / dryness persists", "Heat or irritation", "Feels nourished"]]]]];
+$('panels').innerHTML=P.map((p,i)=>'<details'+(i?'':' open')+'><summary>'+(i+1)+'. '+p[0]+'</summary>'+p[1].map((q,j)=>'<fieldset><legend>'+q[0]+'</legend>'+q[1].map((o,k)=>'<label><input type="radio" name="q'+i+'_'+j+'" value="'+k+'"> '+'ABC'[k]+'. '+o+'</label>').join('')+'</fieldset>').join('')+'</details>').join('')+'<button id="go">Show my result</button>';
+$('start').onclick=()=>{$('panels').hidden=false;$('start').hidden=true};
+$('panels').style.cssText='display:flex;flex-direction:column;gap:10px';$('panels').style.display='';
+$('go').onclick=()=>{
+ const n=[0,0,0];let miss=null,left=0;
+ P.forEach((p,i)=>p[1].forEach((q,j)=>{const c=document.querySelector('[name=q'+i+'_'+j+']:checked');if(c)n[c.value]++;else if(!q[2]){left++;miss=miss||document.querySelector('[name=q'+i+'_'+j+']')}}));
+ const r=$('res');r.hidden=false;
+ if(left){r.textContent=left+' questions still need an answer.';miss.closest('details').open=true;miss.focus();return}
+ const t=n[0]+n[1]+n[2],pc=n.map(x=>x*100/t),top=Math.max(...pc),N=['Vatham','Pitham','Kapham'];
+ const d=N.map((x,i)=>i).filter(i=>top-pc[i]<=5+1e-9);
+ r.innerHTML='<h3>'+(d.length>1?'Mixed: ':'Dominant: ')+d.map(i=>N[i]).join(' and ')+'</h3>'+N.map((x,i)=>'<p>'+x+': '+n[i]+' of '+t+' ('+Math.round(pc[i])+'%)</p><div class="bar"><i style="width:'+pc[i]+'%;background:'+['#3d8bff','#ff4a3d','#fff'][i]+'"></i></div>').join('')+'<p>This is a learning guide, not a medical diagnosis.</p>';
+ r.scrollIntoView();
+};
+$('msg').oninput=e=>$('send').href='mailto:Vjsiddha072@gmail.com?subject=Yakkai%20comment&body='+encodeURIComponent(e.target.value);
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const COL=[0x3d8bff,0xff4a3d,0xffffff],R=Math.random,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let dosha=0;
+function time(){const d=new Intl.DateTimeFormat('en-GB',{timeZone:$('tz').value,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date());dosha=Math.floor(((+d.slice(0,2)+6)%12)/4);$('clock').textContent=d+' now: '+['Vatham','Pitham','Kapham'][dosha]+' time'}
+time();$('tz').onchange=time;setInterval(time,15000);
+try{
+const T=THREE,V=[],M=c=>new T.MeshLambertMaterial({color:c});
+function scene(id,z,y){const el=$(id),r=new T.WebGLRenderer({antialias:true,alpha:true}),s=new T.Scene(),c=new T.PerspectiveCamera(42,1,.1,100);c.position.set(0,y,z);c.lookAt(0,0,0);el.appendChild(r.domElement);
+ const size=()=>{r.setPixelRatio(Math.min(devicePixelRatio,2));r.setSize(el.clientWidth,el.clientHeight);c.aspect=el.clientWidth/el.clientHeight;c.fov=c.aspect<1?54:42;c.updateProjectionMatrix()};size();addEventListener('resize',size);
+ s.add(new T.HemisphereLight(0xfff1da,0x3a2415,1));V.push(()=>r.render(s,c));return s}
+const add=(p,g,m,x=0,y=0,z=0)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);p.add(o);return o};
+const pts=(a,c,z)=>{const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(a,3));return new T.Points(g,new T.PointsMaterial({color:c,size:z}))};
+// human figure sampled from a drawn silhouette
+const cv=document.createElement('canvas');cv.width=200;cv.height=440;const x=cv.getContext('2d');x.fillStyle=x.strokeStyle='#000';x.lineCap=x.lineJoin='round';
+x.beginPath();x.ellipse(100,40,21,27,0,0,7);x.fill();
+const path=d=>x.fill(new Path2D(d));
+path('M91 60 L91 76 C86 84 70 84 58 92 C52 98 54 112 64 130 C70 150 76 166 76 182 C74 198 68 212 68 232 L100 240 L132 232 C132 212 126 198 124 182 C124 166 130 150 136 130 C146 112 148 98 142 92 C130 84 114 84 109 76 L109 60 Z');
+for(const m of[1,-1]){x.save();if(m<0){x.translate(200,0);x.scale(-1,1)}
+ path('M64 90 C50 94 48 112 46 132 C44 152 38 166 35 184 C30 208 27 222 25 234 C20 244 17 260 22 264 C25 266 27 256 29 254 C28 266 33 270 35 262 C40 258 41 244 37 236 C42 218 48 204 52 190 C58 174 60 160 62 144 C66 130 70 118 72 104 Z');
+ path('M68 224 C64 252 68 290 76 320 C72 340 72 358 78 382 C82 398 83 406 82 412 C76 420 66 426 68 430 C78 434 92 432 93 424 C95 416 92 410 93 404 C96 380 99 358 94 322 C98 296 101 268 100 236 Z');x.restore()}
+const im=x.getImageData(0,0,200,440).data,D=new Float32Array(88000);for(let i=0;i<88000;i++)D[i]=im[i*4+3]>128?99:0;
+for(let i=201;i<87800;i++)if(D[i])D[i]=Math.min(D[i],D[i-1]+1,D[i-200]+1,D[i-201]+1.4,D[i-199]+1.4);
+for(let i=87798;i>200;i--)if(D[i])D[i]=Math.min(D[i],D[i+1]+1,D[i+200]+1,D[i+201]+1.4,D[i+199]+1.4);
+function figure(s,cols){const P=[],C=[],k=new T.Color();for(let n=0;n<15000;){const px=R()*200,py=R()*440,d=D[(py|0)*200+(px|0)];if(!d||(d>3&&R()<.45))continue;n++;
+ const z=Math.sqrt(Math.min(d,18)*(36-Math.min(d,18)))*.85*(R()<.5?1:-1)*(d>2?1:R());P.push((px-100)/80,(220-py)/80,z/80);k.setHex(cols[py<76?0:py<232?1:2]);k.multiplyScalar(d<2.5?1:.5+R()*.35);C.push(k.r,k.g,k.b)}
+ const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(P,3));g.setAttribute('color',new T.Float32BufferAttribute(C,3));
+ const p=new T.Points(g,new T.PointsMaterial({vertexColors:true,size:.024,transparent:true,blending:T.AdditiveBlending,depthWrite:false}));s.add(p);return p}
+const ring=(s,w,y,o)=>{const t=add(s,new T.TorusGeometry(w,.008,6,128),new T.MeshBasicMaterial({color:0xe2bd85,transparent:true,opacity:o}),0,y);t.rotation.x=1.5708;return t};
+const s1=scene('s1',8.6,0),F=figure(s1,[0xffe2b0,0xeac48c,0xd2a870]);[[1.3,.8],[1.75,.4],[2.2,.2]].forEach(a=>ring(s1,a[0],-2.75,a[1]));
+const s2=scene('s2',9,1.4),H=figure(s2,COL);[[1.9,.9],[1.5,.5],[1,.8],[.45,.9]].forEach(a=>ring(s2,a[0],-2.75,a[1]));
+add(s2,new T.CylinderGeometry(2,2.1,.16,96),M(0x3a2617),0,-2.9);
+add(s2,new T.CylinderGeometry(1.4,.8,5,48,1,true),new T.MeshBasicMaterial({color:0xffd9a0,transparent:true,opacity:.06,side:2,depthWrite:false}),0,-.25);
+const scan=ring(s2,1.1,0,.9);
+// slide 3: Earth assembling from particles
+const s3=scene('s3',7.6,0),land=[],sea=[],C=[[50,-100,22,35],[72,-40,11,18],[18,-95,9,12],[-8,-60,16,20],[-32,-65,20,9],[8,18,24,25],[-18,25,17,14],[52,15,14,25],[58,90,18,70],[32,100,15,25],[24,45,10,13],[21,79,13,9],[3,112,7,18],[-25,134,12,20]];
+for(let i=0;i<9000;i++){const y=1-2*(i+.5)/9000,f=Math.sqrt(1-y*y),q=i*2.39996,x=f*Math.cos(q),z=f*Math.sin(q),la=Math.asin(y)*57.3,lo=Math.atan2(x,z)*57.3,on=C.some(c=>((la-c[0])/c[2])**2+((lo-c[1])/c[3])**2<1);if(on||i%5==0)(on?land:sea).push(x*2.4,y*2.4,z*2.4)}
+const W=new T.Group(),L=[pts(land,COL[0],.05),pts(sea,0x8a6a4a,.025)];L.forEach(l=>{const a=l.geometry.attributes.position.array;l.userData={h:a.slice(),f:a.map(()=>(R()-.5)*14)};W.add(l)});s3.add(W);
+let t0=null;new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){t0=performance.now();o.disconnect()}},{threshold:.4}).observe($('s3'));
+(function loop(){const t=still?0:performance.now();
+ const k=still||t0===null?0:Math.max(0,1-(t-t0)/3500);
+ L.forEach(l=>{const p=l.geometry.attributes.position,{h,f}=l.userData;for(let i=0;i<h.length;i++)p.array[i]=h[i]+(f[i]-h[i])*k*k;p.needsUpdate=true});
+ L[0].material.color.setHex(COL[dosha]);W.rotation.y=t/5000;H.rotation.y=Math.sin(t/1800)*.7;F.rotation.y=Math.sin(t/2600)*.55;scan.position.y=-.2+Math.sin(t/1100)*2.4;
+ V.forEach(f=>f());requestAnimationFrame(loop)})();
+}catch(e){document.querySelectorAll('.stage').forEach(s=>s.textContent='The 3D view could not load on this device.')}
+</script></body></html>
